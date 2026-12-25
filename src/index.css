@@ -3,18 +3,19 @@
 
 @import "tailwindcss";
 
-/* 1. THEME CONFIGURATION */
+/* ========================================
+   1. THEME CONFIGURATION
+======================================== */
 
 @theme {
   --font-sans: "Inter", sans-serif;
 
-  /* Light theme colors */
+  /* Colors */
   --color-cream: #F5F0E8;
   --color-brown: #3B2A22;
   --color-muted-brown: #806A5A;
   --color-warm-taupe: #D6C5B2;
 
-  /* Dark theme colors */
   --color-dark-bg: #211A17;
   --color-dark-card: #30251F;
   --color-light-text: #C5B5A6;
@@ -31,7 +32,9 @@
   --container-width: 1200px;
 }
 
-/* 2. SEMANTIC THEME VARIABLES*/
+/* ========================================
+   2. THEME VARIABLES
+======================================== */
 
 :root {
   color-scheme: light;
@@ -51,7 +54,8 @@
   --accent: #806A5A;
 }
 
-/* Semantic Tailwind utilities */
+/* Tailwind semantic colors */
+
 @theme inline {
   --color-background: var(--background);
   --color-heading: var(--heading);
@@ -59,7 +63,9 @@
   --color-accent: var(--accent);
 }
 
-/*3. BASE LAYER */
+/* ========================================
+   3. BASE LAYER
+======================================== */
 
 @layer base {
   * {
@@ -83,7 +89,33 @@
   h1, h2, h3, h4, h5, h6 {
     color: var(--heading);
     font-weight: 700;
+  }
+
+  h1 {
+    font-size: 3.75rem;
+    line-height: 1.1;
+  }
+
+  h2 {
+    font-size: 2.25rem;
     line-height: 1.2;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+
+  h4 {
+    font-size: 1.25rem;
+  }
+
+  h5 {
+    font-size: 1.125rem;
+  }
+
+  h6 {
+    font-size: 1rem;
   }
 
   p {
@@ -111,7 +143,9 @@
   }
 }
 
-/*4. COMPONENT LAYER */
+/* ========================================
+   4. COMPONENT LAYER
+======================================== */
 
 @layer components {
   .container-custom {
@@ -136,7 +170,6 @@
 
   .card {
     background-color: var(--accent);
-    border: 1px solid var(--accent);
     border-radius: 0.875rem;
     padding: 1.5rem;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -191,18 +224,21 @@
   }
 }
 
-
-/*5. RESPONSIVE STYLES*/
-
+/* ========================================
+   5. RESPONSIVE STYLES
+======================================== */
 
 @media (max-width: 767px) {
-  :root {
-    --text-hero: 2.5rem;
-    --text-section: 1.75rem;
-    --text-project: 1.3125rem;
-    --text-body: 0.9375rem;
-    --text-nav: 0.875rem;
-    --text-small: 0.75rem;
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  h3 {
+    font-size: 1.3125rem;
   }
 
   .container-custom {
