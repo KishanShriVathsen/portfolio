@@ -4,7 +4,7 @@ function About() {
             <div className="flex flex-col gap-10">
 
                 {/* Section Heading */}
-                <div className="text-center">
+                <div className="border-b">
                     <p className="text-foreground text-sm mb-3">
                         GET TO KNOW ME
                     </p>
@@ -14,7 +14,7 @@ function About() {
                 </div>
 
                 {/* About Content */}
-                <div className="max-w-4xl mx-auto flex flex-col gap-6">
+                <div className="mx-auto flex flex-col gap-6">
                     <h3 className="text-heading text-2xl">
                         More than just learning to code.
                     </h3>
