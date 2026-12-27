@@ -189,11 +189,11 @@
     background-color: var(--heading);
     color: var(--background);
     font-weight: 600;
-    transition: opacity 0.2s ease;
+    transition:  0.5s;
   }
 
   .btn-primary:hover {
-    opacity: 0.85;
+    transform: translateY(-0.25rem);
   }
 
   .btn-outline {
@@ -205,11 +205,13 @@
     border-radius: 0.5rem;
     color: var(--heading);
     font-weight: 600;
-    transition: background-color 0.2s ease;
+    transition: 0.5s;
   }
 
   .btn-outline:hover {
     background-color: var(--accent);
+    transform: translateY(-0.25rem);
+
   }
 
   .skill-tag {

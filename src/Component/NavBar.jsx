@@ -3,11 +3,11 @@ function NavBar(){
         <>
         <div className="p-3 border-b">
             <ul className="flex justify-around">
-                <a href="#" className="transition duration-500 hover:scale-105 hover:bg-accent p-1.5 rounded-lg">Home</a>
-                <a href="#" className="transition duration-500 hover:scale-105 hover:bg-accent p-1.5 rounded-lg">About</a>
-                <a href="#" className="transition duration-500 hover:scale-105 hover:bg-accent p-1.5 rounded-lg">Skills</a>
-                <a href="#" className="transition duration-500 hover:scale-105 hover:bg-accent p-1.5 rounded-lg">Projects</a>
-                <a href="#" className="transition duration-500 hover:scale-105 hover:bg-accent p-1.5 rounded-lg">Contect</a>
+                <a href="#" className="transition duration-500 hover:scale-110 hover:text-heading">Home</a>
+                <a href="#" className="transition duration-500 hover:scale-110 hover:text-heading">About</a>
+                <a href="#" className="transition duration-500 hover:scale-110 hover:text-heading">Skills</a>
+                <a href="#" className="transition duration-500 hover:scale-110 hover:text-heading">Projects</a>
+                <a href="#" className="transition duration-500 hover:scale-110 hover:text-heading">Contect</a>
             </ul>
         </div>
         </>
