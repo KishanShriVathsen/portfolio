@@ -20,7 +20,7 @@ function Contact() {
     ];
 
     return (
-        <section id="contact" className="section container-custom">
+        <section id="contect" className="section container-custom">
 
             {/* Section Heading */}
             <div className="border-b border-accent pb-6 mb-10">

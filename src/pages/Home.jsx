@@ -1,6 +1,6 @@
 function Home(){
     return(
-        <div className="mt-50 flex flex-col gap-8 p-10 h-[65vh]">
+        <section id="home" className="mt-50 flex flex-col gap-8 p-10 h-[65vh]">
             <div>
                  <h1 className="text-foreground">Hi, I'm Kishan Shri Vathsen</h1>
             </div>
@@ -12,7 +12,7 @@ function Home(){
                 <button className="btn-primary"><h4 className="text-background">View Projects</h4></button>
                 <button className="btn-outline">Contact Me</button>
             </div>
-        </div>
+        </section>
     );
 }
 
