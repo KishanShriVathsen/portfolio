@@ -6,7 +6,7 @@ function Skills() {
         },
         {
             title: "Frontend Development",
-            skills: ["HTML5", "CSS3", "React", "Tailwind CSS", "React Router"]
+            skills: ["HTML5", "CSS3", "React", "Tailwind CSS"]
         },
         {
             title: "Backend & APIs",
