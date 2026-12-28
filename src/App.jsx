@@ -4,6 +4,7 @@ import About from "./pages/About";
 import Skills from "./pages/Skills";
 import Projects from "./pages/Projects";
 import Contact from "./pages/Contact";
+import Footer from "./pages/Footer";
 import { useState,useEffect } from "react";
 function App(){
   const [darkMode,setDarkMode]=useState(()=>{
@@ -27,6 +28,7 @@ function App(){
     <Skills/>
     <Projects/>
     <Contact/>
+    <Footer/>
     </>
   );
 }

@@ -30,7 +30,7 @@ function Skills() {
 
                 <h2 className="section-title">Technical Skills</h2>
 
-                <p className="text-foreground mt-3 max-w-2xl">Technologies and tools I use to build web applicationsand develop my software engineering skills.</p>
+                <p className="text-foreground mt-3 max-w-2xl">Technologies and tools I use to build web applications and develop my software engineering skills.</p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
