@@ -137,7 +137,7 @@ function Projects() {
                 <p className="text-foreground mt-3 max-w-2xl">A look at my coding activity and contributions on GitHub.</p>
             </div>
 
-            <div className="card overflow-x-auto">
+            <div className="bg-black p-5 rounded-2xl overflow-x-auto">
                 <div className="min-w-max overflow-y-auto">
                     <GitHubCalendar username="KishanShriVathsen" blockSize={window.innerWidth<640 ? 8:15}/>
                 </div>
