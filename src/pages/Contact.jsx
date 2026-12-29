@@ -77,12 +77,12 @@ function Contact() {
 
                     <div className="flex flex-col gap-2">
                         <label htmlFor="name">Your Name</label>
-                        <input type="text" id="name" name="Name" placeholder="Enter your name" required className="w-full rounded-lg border border-accent bg-background p-3 text-heading outline-none focus:ring-2 focus:ring-accent" />
+                        <input type="text" id="name" name="Name" autoComplete="name" placeholder="Enter your name" required className="w-full rounded-lg border border-accent bg-background p-3 text-heading outline-none focus:ring-2 focus:ring-accent" />
                     </div>
 
                     <div className="flex flex-col gap-2">
                         <label htmlFor="email">Your Email</label>
-                        <input type="email" id="email" name="Email" placeholder="Enter your email" required className="w-full rounded-lg border border-accent bg-background p-3 text-heading outline-none focus:ring-2 focus:ring-accent" />
+                        <input type="email" id="email" name="Email" autoComplete="email" placeholder="Enter your email" required className="w-full rounded-lg border border-accent bg-background p-3 text-heading outline-none focus:ring-2 focus:ring-accent" />
                     </div>
 
                     <div className="flex flex-col gap-2">
